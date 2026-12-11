@@ -255,6 +255,8 @@ See [CHANGELOG.md](https://github.com/asignua/filament-relation-manager-tabs/blo
 
 All plugins: <https://filamentphp.com/plugins?q=asign>
 
+This plugin on asign.tech: <https://asign.tech/en/plugins/relation-manager-tabs>
+
 Catalogue of free and commercial plugins: <https://asign.tech/en/plugins>
 
 ## License
